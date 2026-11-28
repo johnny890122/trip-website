@@ -46,10 +46,10 @@
         { "mode": "walk" } ] },
       { "from": "12:45", "to": "14:00", "legs": [ { "mode": "walk" } ] },
       { "from": "14:00", "to": "15:00", "legs": [ { "mode": "car", "label": "計程車 飯店 → 杜甫草堂" } ] },
-      { "from": "15:00", "to": "17:45", "legs": [ { "mode": "car", "label": "計程車 杜甫草堂 → 玉林" } ],
-        "cases": [ { "to": ["B"], "legs": [ { "mode": "car", "label": "計程車 杜甫草堂 → 九眼橋" } ] } ] },
-      { "from": "17:45", "to": "18:30", "legs": [ { "mode": "walk" } ],
-        "cases": [ { "from": ["B"], "legs": [ { "mode": "car", "label": "地鐵或計程車（時間未查到）" } ] } ] }
+      { "from": "15:00", "to": "17:30", "legs": [ { "mode": "car", "label": "計程車 杜甫草堂 → 成都博物館" } ] },
+      { "from": "17:30", "to": "19:10", "legs": [ { "mode": "walk" } ] },
+      { "from": "19:10", "to": "20:05", "legs": [ { "mode": "walk" } ] },
+      { "from": "20:05", "to": "21:05", "legs": [ { "mode": "car", "label": "計程車 夫妻肺片 → 飯店" } ] }
     ],
     "5": [
       { "from": "start", "to": "09:04", "legs": [
@@ -66,17 +66,12 @@
         { "mode": "subway", "relation": 8297247, "board": "倪家桥", "alight": "省体育馆", "label": "成都地鐵 1 號線" },
         { "mode": "subway", "relation": 8297265, "board": "省体育馆", "alight": "熊猫大道", "label": "成都地鐵 3 號線" },
         { "mode": "car", "label": "408 路擺渡車（示意）" } ] },
-      { "from": "08:00", "to": "11:30", "legs": [ { "mode": "car", "label": "408 路擺渡車（示意）" } ] },
-      { "from": "11:30", "to": "12:30", "legs": [
-        { "mode": "subway", "relation": 8297265, "board": "熊猫大道", "alight": "春熙路", "label": "成都地鐵 3 號線" },
-        { "mode": "walk" } ] },
-      { "from": "12:30", "to": "13:45", "legs": [ { "mode": "walk" } ] },
-      { "from": "13:45", "to": "15:45", "legs": [ { "mode": "walk" } ] },
-      { "from": "15:45", "to": "16:30", "legs": [ { "mode": "walk" } ],
-        "cases": [ { "to": ["B"], "legs": [ { "mode": "car", "label": "計程車 小名堂 → 飯店" } ] } ] },
-      { "from": "16:30", "to": "17:45", "legs": [ { "mode": "car", "label": "計程車 人民公園 → 飯店" } ],
-        "cases": [ { "from": ["B"], "legs": [ { "mode": "walk" } ] } ] },
-      { "from": "17:45", "to": "18:30", "legs": [ { "mode": "walk" } ] }
+      { "from": "08:00", "to": "12:13", "legs": [ { "mode": "car", "label": "計程車 熊貓基地南門 → 犀浦站" } ] },
+      { "from": "12:13", "to": "12:45", "legs": [ { "mode": "car", "label": "城際列車 犀浦 → 離堆公園（示意）" } ] },
+      { "from": "12:45", "to": "13:30", "legs": [ { "mode": "walk" } ] },
+      { "from": "13:30", "to": "17:51", "legs": [ { "mode": "walk" } ] },
+      { "from": "17:51", "to": "18:25", "legs": [ { "mode": "car", "label": "城際列車 離堆公園 → 犀浦，轉計程車回飯店（示意）" } ] },
+      { "from": "18:25", "to": "20:00", "legs": [ { "mode": "walk" } ] }
     ],
     "7": [
       { "from": "start", "to": "19:00", "legs": [ { "mode": "car", "label": "計程車 飯店 → 武侯祠大街" } ] },
@@ -94,8 +89,10 @@
       { "from": "20:00", "to": "21:15", "legs": [ { "mode": "car", "label": "計程車 → 飯店" } ] }
     ],
     "10": [
-      { "from": "start", "to": "18:45", "legs": [ { "mode": "walk" } ] },
-      { "from": "18:45", "to": "20:30", "legs": [ { "mode": "walk" } ] }
+      { "from": "start", "to": "19:00", "legs": [ { "mode": "car", "label": "計程車 飯店 → 人民公園" } ] },
+      { "from": "19:00", "to": "20:10", "legs": [ { "mode": "car", "label": "計程車 人民公園 → 玉林" } ] },
+      { "from": "20:10", "to": "21:10", "legs": [ { "mode": "walk" } ] },
+      { "from": "21:10", "to": "22:00", "legs": [ { "mode": "walk" } ] }
     ],
     "11": [
       { "from": "start", "to": "18:45", "legs": [ { "mode": "walk" } ] },

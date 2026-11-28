@@ -11,7 +11,7 @@
 {"name":"詩史堂・大廨","ja":"诗史堂・大廨","time":"16:05","lat":30.66260,"lon":104.02458,"desc":"中軸線往南：詩史堂 → 大廨（相距約 30 m）；東側有廁所（OSM）","must":true,"photo":"dufu-shishi"},
 {"name":"草堂影壁","ja":"草堂影壁","time":"16:25","lat":30.66191,"lon":104.02405,"desc":"碎瓷鑲嵌的「草堂」影壁；從這裡沿花徑（紅牆）往東","must":true,"photo":"dufu-yingbi"},
 {"name":"大雅堂","ja":"大雅堂","time":"16:30","lat":30.66218,"lon":104.02633,"desc":"彩釉鑲嵌磨漆壁畫、12 尊歷代詩人雕塑","must":true,"photo":"dufu-daya"},
-{"name":"南門","ja":"杜甫草堂南门（草堂路2号）","time":"17:00","lat":30.66111,"lon":104.02642,"desc":"17:00 在南門外搭計程車去玉林；門內有廁所（OSM）","photo":"dufu-south"}
+{"name":"南門","ja":"杜甫草堂南门（草堂路2号）","time":"17:00","lat":30.66111,"lon":104.02642,"desc":"17:00 在南門外搭計程車去成都博物館；門內有廁所（OSM）","photo":"dufu-south"}
 ],
 "photos":[
 {"id":"dufu1","pick":"File:杜甫草堂西门（正门） 01.jpg","label":"杜甫草堂","cat":["Category:Du Fu Thatched Cottage"],"q":["Du Fu Thatched Cottage Chengdu"]},

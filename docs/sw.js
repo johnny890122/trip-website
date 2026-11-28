@@ -9,7 +9,7 @@
  * 改版時把 CACHE 的版本號 +1，舊快取會在 activate 時清掉。
  * hero 照片（約 11 MB）不預先快取，看過的才存。
  */
-const CACHE = 'site-v122';
+const CACHE = 'site-v150';
 
 const PRECACHE = [
   './',
@@ -44,11 +44,13 @@ const PRECACHE = [
   './2027-02/map/places.json',
   './2027-02/map/routes.json',
   './2027-02/checklist/index.html',
+  './2027-02/intro/index.html',
   './2027-02/budget/index.html',
   './2026-12/index.html',
   './2026-12/hero/hero.js',
   './2026-12/trip.js',
   './2026-12/final/index.html',
+  './2026-12/wulong/index.html',
   './2026-12/map/index.html',
   './2026-12/map/spot.html',
   './2026-12/map/places.json',
