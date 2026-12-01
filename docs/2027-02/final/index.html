@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>關西之旅｜〔M/D - M/D〕</title>
-  <meta name="description" content="關西之旅行程表（〔YYYY 年 M 月 D 日～D 日〕）">
+  <title>關西之旅｜2/9 - 2/15</title>
+  <meta name="description" content="關西之旅行程表（2027 年 2 月 9 日～15 日）">
   <meta name="theme-color" content="#B5451B">
   <link rel="stylesheet" href="../../assets/itinerary.css?v=20261113b">
   <!-- 字體非阻塞載入：CDN 連不上（例如在日本沒網路）時直接用系統內建中日文字型 -->
@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="〔短名稱〕">
+<meta name="apple-mobile-web-app-title" content="關西">
 <script src="../../assets/offline.js" defer></script>
 </head>
 <body>
@@ -26,7 +26,7 @@
   <header class="site-header" data-hero>
     <div class="container">
       <h1>關西之旅</h1>
-      <p class="trip-dates">〔YYYY年 M月D日（○）→ M月D日（○）｜N天N夜・N 人〕</p>
+      <p class="trip-dates">2027年 2月9日（二）→ 2月15日（一）｜7天6夜</p>
       <div class="toolbar">
         <a class="tb-link" href="../index.html">← 回首頁</a>
         <a class="tb-link" href="../map/index.html">🗺️ 地圖</a>
@@ -38,41 +38,245 @@
     </div>
   </header>
 
-  <!-- ====== FLIGHT BANNER ======
-  航班訂好後再加（格式見 docs/2026-11/final/index.html 的 .flight-banner）：
-  <div class="flight-banner"><div class="flight-row">
-    <div class="flight-item"><span>🛫</span><span><strong>去程</strong> 〔HH:MM〕<span class="fb-ap"> 〔TPE〕</span> → 〔HH:MM〕<span class="fb-ap"> 〔XXX〕</span></span></div>
-  </div></div>
-  -->
+  <!-- ====== FLIGHT BANNER ====== -->
+  <div class="flight-banner">
+    <div class="flight-row"><div class="flight-item"><span>🛫</span><span><strong>去程 BR148</strong> 2/9 15:25<span class="fb-ap"> KHH</span> → 19:15<span class="fb-ap"> KIX</span></span></div></div>
+    <div class="flight-row"><div class="flight-item"><span>🛬</span><span><strong>回程 BR175</strong> 2/15 19:00<span class="fb-ap"> UKB</span> → 21:15<span class="fb-ap"> TPE</span></span></div></div>
+  </div>
 
-  <!-- ====== STICKY DAY NAV ====== 一天一個按鈕，格式見 trips/_template/itinerary-snippets.html -->
+  <!-- ====== STICKY DAY NAV ====== -->
   <nav class="day-nav" id="dayNav" aria-label="日期切換">
     <div class="day-nav-inner" role="tablist">
-      <button role="tab" aria-selected="true"  aria-controls="day-1" onclick="showDay(1)" id="nav-1" class="active">DAY 1<br><small>〔M/D (○)〕</small></button>
+      <button role="tab" aria-selected="true" aria-controls="day-1" onclick="showDay(1)" id="nav-1" class="active">DAY 1<br><small>2/9 (二)</small></button>
+      <button role="tab" aria-selected="false" aria-controls="day-2" onclick="showDay(2)" id="nav-2">DAY 2<br><small>2/10 (三)</small></button>
+      <button role="tab" aria-selected="false" aria-controls="day-3" onclick="showDay(3)" id="nav-3">DAY 3<br><small>2/11 (四)</small></button>
+      <button role="tab" aria-selected="false" aria-controls="day-4" onclick="showDay(4)" id="nav-4">DAY 4<br><small>2/12 (五)</small></button>
+      <button role="tab" aria-selected="false" aria-controls="day-5" onclick="showDay(5)" id="nav-5">DAY 5<br><small>2/13 (六)</small></button>
+      <button role="tab" aria-selected="false" aria-controls="day-6" onclick="showDay(6)" id="nav-6">DAY 6<br><small>2/14 (日)</small></button>
+      <button role="tab" aria-selected="false" aria-controls="day-7" onclick="showDay(7)" id="nav-7">DAY 7<br><small>2/15 (一)</small></button>
     </div>
   </nav>
 
   <!-- ====== MAIN ====== -->
   <main>
 
-    <!-- ====== DAY 1 ====== 天、時間軸項目的 HTML 從 trips/_template/itinerary-snippets.html 複製 -->
-    <section class="day-section active" id="day-1" data-date="〔YYYY-MM-DD〕">
+    <section class="day-section active" id="day-1" data-date="2027-02-09">
       <div class="container">
-        <div class="day-header">
-          <div class="day-badge">
-            <span class="day-num">1</span>
-            <span class="day-label">DAY</span>
-          </div>
-          <div class="day-info">
-            <h2>Day 1｜〔M月D日（○）〕</h2>
-            <p class="date-str">〔還沒排：先收集候選景點、美食、活動，日期與航班確定後再排時間表〕</p>
-          </div>
-        </div>
+        <div class="day-header"><div class="day-badge"><span class="day-num">1</span><span class="day-label">DAY</span></div><div class="day-info"><h2>Day 1｜2月9日（二）</h2><p class="date-str">高雄 → 關西機場 → 大阪</p></div></div>
         <div class="kind-legend"><span><b style="color:var(--primary)">▌</b>主行程＝已訂或非去不可</span><span><b style="color:var(--on-surface-muted)">┆</b>交通＝移動，不算在行程裡</span><span><b style="color:var(--secondary)">┊</b>彈性＝可左右滑動換方案</span></div>
-
         <div class="timeline">
-
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">19:15</span><span class="tl-icon">🛬</span><span class="tl-title">抵達關西機場（BR148）</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>高雄 15:25 起飛，關西機場 19:15 抵達（當地時間）。</p></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body"><b>入境時間為估算</b><br>以下抓落地後約 1 小時完成入境、領行李。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=関西空港駅" target="_blank" rel="noopener">📍 關西空港站</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">20:26</span><span class="tl-icon">🚆</span><span class="tl-title">南海空港線｜關西空港 20:26 → 難波 21:15</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>走到南海電鐵關西空港站。</li><li>搭 20:26 空港急行往難波，49 分，¥970。</li></ol></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body"><b>20:26 很緊，趕不上很正常</b><br>下一班 20:36 → 21:26、20:47 → 21:50。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">21:30</span><span class="tl-icon">🏨</span><span class="tl-title">入住｜大阪住宿（未訂）</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>2/9、2/10 連住兩晚。住宿還沒訂，地圖與車程暫以南海難波站起算。</p></div>
+            <div class="tl-tips"><div class="tip book"><span class="tip-ico">📌</span><span class="tip-body"><b>待訂</b><br>訂好後改成實際飯店與步行時間。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=南海なんば駅" target="_blank" rel="noopener">📍 難波（住宿未定）</a></div>
         </div>
+        <div class="day-maps"><h4>📍 今日相關地圖</h4><div class="map-list"><a class="map-chip map-chip-primary" href="../map/index.html?day=1">🗺️ 在地圖上看這天</a></div></div>
+      </div>
+    </section>
+
+    <section class="day-section" id="day-2" data-date="2027-02-10">
+      <div class="container">
+        <div class="day-header"><div class="day-badge"><span class="day-num">2</span><span class="day-label">DAY</span></div><div class="day-info"><h2>Day 2｜2月10日（三）</h2><p class="date-str">大阪：天王寺初庚申、大阪城梅林與燈飾</p></div></div>
+        <div class="kind-legend"><span><b style="color:var(--primary)">▌</b>主行程＝已訂或非去不可</span><span><b style="color:var(--on-surface-muted)">┆</b>交通＝移動，不算在行程裡</span><span><b style="color:var(--secondary)">┊</b>彈性＝可左右滑動換方案</span></div>
+        <div class="timeline">
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">10:30</span><span class="tl-icon">🚇</span><span class="tl-title">地下鐵御堂筋線｜難波 → 天王寺</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>從住宿到地下鐵難波站（住宿未定，步行時間未查）。</li><li>搭御堂筋線往天王寺方向，班距短、隨到隨搭（車程與車資未查）。</li></ol></div></div>
+          <div class="timeline-item is-flex"><div class="tl-header"><span class="tl-time">11:00</span><span class="tl-icon">🖼️</span><span class="tl-title">阿倍野 HARUKAS 美術館｜Lucie Rie 陶藝展</span><span class="tl-kind flex">彈性</span><span class="tl-plan" aria-hidden="true">A</span></div>
+            <div class="plans" data-plans><div class="plans-nav"><span class="plans-hint">方案</span><button type="button" class="plan-arrow" data-dir="-1" aria-label="上一個方案">‹</button><div class="plan-dots"><button type="button" class="plan-dot active" data-i="0" aria-label="方案 A">A</button><button type="button" class="plan-dot" data-i="1" aria-label="方案 B">B</button></div><button type="button" class="plan-arrow" data-dir="1" aria-label="下一個方案">›</button></div><div class="plans-viewport"><div class="plans-track">
+              <div class="plan is-active" data-i="0" data-icon="🖼️" role="tabpanel" aria-label="方案 A"><span class="plan-title" hidden>阿倍野 HARUKAS 美術館｜Lucie Rie 陶藝展</span><div class="plan-head"><span class="plan-tag">A</span>就在天王寺站</div><div class="plan-body"><p>阿倍野 HARUKAS 16 樓。2026/12/26～2027/3/7，火～五 10:00～20:00，一般 ¥1,800（摘要）。<a href="https://www.aham.jp/exhibition/future/" target="_blank" rel="noopener">來源</a></p></div></div>
+              <div class="plan" data-i="1" data-icon="🛍️" role="tabpanel" aria-label="方案 B"><span class="plan-title" hidden>大阪韓國城（生野）</span><div class="plan-head"><span class="plan-tag">B</span>K-pop 周邊、韓國小吃街</div><div class="plan-body"><p>鶴橋站或 JR 桃谷站步行約 10 分；10:00～18:00 車輛管制（摘要）。附近的 Plus K 周邊店以週末假日營業為主，平日不一定開。<a href="https://maido-bob.osaka/spot/tsuruhashi-koreatown/" target="_blank" rel="noopener">來源</a></p><div class="plan-route"><div class="plan-route-title">🧭 導遊型交通指引</div><ol><li>不走上一張交通卡：難波搭千日前線到鶴橋（10:40 → 10:45，¥190，從南海難波走到地下鐵約 7 分）。</li><li>回庚申堂：約 12:45 離開，步行約 10 分到 JR 桃谷站。</li><li>環狀線 13:02 → 天王寺 13:06（¥150，下一班 13:07），步行約 6 分到庚申堂。</li></ol></div><div class="plan-ref"><div class="pr-name">大阪コリアタウン</div><div class="pr-links"><a class="pr-map" href="https://maps.google.com/maps?q=大阪コリアタウン" target="_blank" rel="noopener">在 Google Maps 開啟</a></div></div></div></div>
+            </div></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=あべのハルカス美術館" target="_blank" rel="noopener">📍 HARUKAS 美術館</a></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">13:45</span><span class="tl-icon">🔥</span><span class="tl-title">四天王寺庚申堂｜初庚申 14:00 護摩供</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>一年第一個庚申日的緣日，14:00 柴燈大護摩供。本庚申 8:30～16:00，免費參拜。<a href="https://www.shitennoji.or.jp/event/2/" target="_blank" rel="noopener">官網</a></p></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>日期是推算的</b><br>官網頁面標「令和9年度」，2/10 是用干支日核對。出發前再看一次官網。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=四天王寺庚申堂" target="_blank" rel="noopener">📍 庚申堂</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">14:35</span><span class="tl-icon">🚆</span><span class="tl-title">JR 環狀線｜天王寺 14:45 → 大阪城公園 14:56</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>庚申堂步行約 6 分到 JR 天王寺站。</li><li>搭大阪環狀線（鶴橋・京橋方面）14:45，11 分，¥180；下一班 14:50。</li><li>大阪城公園站步行約 17 分到天守閣。</li></ol></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">15:15</span><span class="tl-icon">🏯</span><span class="tl-title">大阪城梅林、天守閣與豐臣石垣館</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>梅林約 1,270 株、免費。天守閣 9:00～18:00（17:30 停止入館），大人 ¥1,200，含豐臣石垣館。<a href="https://www.osakacastle.net/guide/" target="_blank" rel="noopener">官網</a></p><p>先走梅林再上天守閣，<b>17:35 左右離開</b>往西之丸庭園。</p></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>梅花可能還沒到最盛</b><br>見頃有兩說：2 月上旬起，或 2 月下旬較推薦。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=大阪城天守閣" target="_blank" rel="noopener">📍 大阪城天守閣</a></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">17:45</span><span class="tl-icon">✨</span><span class="tl-title">大阪城燈飾秀（西之丸庭園）</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>天守閣步行約 8 分，天黑後看（日落約 17:36～17:40）。18:45 離開。點燈 17:00～21:30，大人 ¥2,000（優先券 ¥2,500）。展期 2026/11/20～2027/2/14。<a href="https://rurubu.jp/andmore/spot/20005790" target="_blank" rel="noopener">來源</a></p></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>非官方來源</b><br>最終入場寫 21:00 或 21:30，兩說。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=大阪城西の丸庭園" target="_blank" rel="noopener">📍 西之丸庭園</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">18:45</span><span class="tl-icon">🚇</span><span class="tl-title">地下鐵｜谷町四丁目 19:02 → 難波 19:24</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>西之丸庭園步行約 10 分到谷町四丁目站。</li><li>谷町線到谷町九丁目，轉千日前線到難波，¥240；下一班 19:04。</li></ol></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">19:30</span><span class="tl-icon">🏨</span><span class="tl-title">回大阪住宿</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>住宿未定，暫以南海難波站標示。</p></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=南海なんば駅" target="_blank" rel="noopener">📍 難波（住宿未定）</a></div>
+        </div>
+        <div class="day-maps"><h4>📍 今日相關地圖</h4><div class="map-list"><a class="map-chip map-chip-primary" href="../map/index.html?day=2">🗺️ 在地圖上看這天</a></div></div>
+      </div>
+    </section>
+
+    <section class="day-section" id="day-3" data-date="2027-02-11">
+      <div class="container">
+        <div class="day-header"><div class="day-badge"><span class="day-num">3</span><span class="day-label">DAY</span></div><div class="day-info"><h2>Day 3｜2月11日（四・日本國定假日）</h2><p class="date-str">長濱盆梅展 → おごと溫泉</p></div></div>
+        <div class="kind-legend"><span><b style="color:var(--primary)">▌</b>主行程＝已訂或非去不可</span><span><b style="color:var(--on-surface-muted)">┆</b>交通＝移動，不算在行程裡</span><span><b style="color:var(--secondary)">┊</b>彈性＝可左右滑動換方案</span></div>
+        <div class="timeline">
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">08:35</span><span class="tl-icon">🚇</span><span class="tl-title">地下鐵＋JR｜難波 08:52 → 大阪 09:30 → 長濱 11:10</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>帶行李出發，南海難波步行約 9 分到四つ橋線なんば站。</li><li>08:52 搭四つ橋線到西梅田，走到 JR 大阪站（09:15 到），¥240；下一班 08:55 → 09:22 仍接得上。</li><li><b>一定要搭</b>大阪 09:30 → 長濱 11:10（直達 1 小時 40 分，¥1,980）。</li></ol></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>錯過時</b><br>下一班直達 10:30 → 12:10。</span></div><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body">長濱站的行李寄放處未查到。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">11:20</span><span class="tl-icon">🌸</span><span class="tl-title">長濱盆梅展（慶雲館）</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>長濱站步行約 5 分。第 76 回 2027/1/10～3/10 無休，9:00～17:00（16:30 停止入館），大人 ¥1,000。<a href="https://bonbai.jp/" target="_blank" rel="noopener">官網</a></p></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=慶雲館+長浜" target="_blank" rel="noopener">📍 慶雲館</a></div>
+          <div class="timeline-item is-flex"><div class="tl-header"><span class="tl-time">12:30</span><span class="tl-icon">🏘️</span><span class="tl-title">黑壁一帶散步</span><span class="tl-kind flex">彈性</span><span class="tl-plan" aria-hidden="true">A</span></div>
+            <div class="plans" data-plans><div class="plans-nav"><span class="plans-hint">方案</span><button type="button" class="plan-arrow" data-dir="-1" aria-label="上一個方案">‹</button><div class="plan-dots"><button type="button" class="plan-dot active" data-i="0" aria-label="方案 A">A</button></div><button type="button" class="plan-arrow" data-dir="1" aria-label="下一個方案">›</button></div><div class="plans-viewport"><div class="plans-track">
+              <div class="plan is-active" data-i="0" data-icon="🏘️" role="tabpanel" aria-label="方案 A"><span class="plan-title" hidden>黑壁一帶散步</span><div class="plan-head"><span class="plan-tag">A</span>盆梅展後在車站附近走走</div><div class="plan-body"><p>慶雲館步行約 7 分。店家營業時間未查到。14:15 離開，步行約 5 分回長濱站。</p></div></div>
+            </div></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=黒壁スクエア+長浜" target="_blank" rel="noopener">📍 黑壁廣場</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">14:28</span><span class="tl-icon">🚆</span><span class="tl-title">JR｜長濱 14:28 → 山科 → おごと溫泉 16:06</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>長濱 14:28 琵琶湖線新快速（姬路行）→ 山科 15:38。</li><li>山科 15:47 湖西線（近江舞子行）→ おごと溫泉 16:06。全程 ¥1,520。</li></ol></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>別搭反方向</b><br>14:11 那班是往北繞行（近江塩津轉車）。下一班查到的是 15:11 → 16:44（轉 2 次）。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">16:15</span><span class="tl-icon">♨️</span><span class="tl-title">入住｜おごと溫泉（未訂）</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>候選：琵琶湖グランドホテル・京近江，一人附早晚餐 ¥24,035（2026/11/28 じゃらん查）。車站車程約 5 分。<a href="https://www.jalan.net/yad302827/" target="_blank" rel="noopener">來源</a></p></div>
+            <div class="tl-tips"><div class="tip book"><span class="tip-ico">📌</span><span class="tip-body"><b>待訂；接駁車要事先聯絡</b></span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=おごと温泉駅" target="_blank" rel="noopener">📍 おごと溫泉站</a></div>
+        </div>
+        <div class="day-maps"><h4>📍 今日相關地圖</h4><div class="map-list"><a class="map-chip map-chip-primary" href="../map/index.html?day=3">🗺️ 在地圖上看這天</a></div></div>
+      </div>
+    </section>
+
+    <section class="day-section" id="day-4" data-date="2027-02-12">
+      <div class="container">
+        <div class="day-header"><div class="day-badge"><span class="day-num">4</span><span class="day-label">DAY</span></div><div class="day-info"><h2>Day 4｜2月12日（五）</h2><p class="date-str">京都東寺 → 宇治平等院 → 萬福寺夜拜 → 神戶</p></div></div>
+        <div class="kind-legend"><span><b style="color:var(--primary)">▌</b>主行程＝已訂或非去不可</span><span><b style="color:var(--on-surface-muted)">┆</b>交通＝移動，不算在行程裡</span><span><b style="color:var(--secondary)">┊</b>彈性＝可左右滑動換方案</span></div>
+        <div class="timeline">
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">09:11</span><span class="tl-icon">🚆</span><span class="tl-title">JR 湖西線｜おごと溫泉 09:11 → 京都 09:32</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li><b>約 08:55 前離開旅館</b>（估算）到 JR おごと溫泉站；車程約 5 分是候選的琵琶湖グランドホテル的數字，接駁時間要問旅館。</li><li>搭湖西線往京都，21 分，¥320。</li><li>行李寄在京都站（寄放地點未查），步行約 23 分到東寺五重塔。</li></ol></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body"><b>下一班</b><br>09:27 → 09:47；晚到就縮短東寺停留。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">10:15</span><span class="tl-icon">🗼</span><span class="tl-title">東寺｜五重塔初層特別公開</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>京の冬の旅：1/8～3/18，8:30～17:00（16:30 止），大人 ¥1,200（含一般公開部分）。<a href="https://ja.kyoto.travel/event/single.php?event_id=15862" target="_blank" rel="noopener">官網</a></p></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=東寺+五重塔" target="_blank" rel="noopener">📍 東寺</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">11:25</span><span class="tl-icon">🚆</span><span class="tl-title">JR 奈良線｜京都 12:04 → 宇治 12:21</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>11:25 離開東寺，步行約 23 分回京都站（行李繼續寄著，晚上回程再領）。</li><li>12:04 みやこ路快速，17 分，¥240。</li></ol></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body"><b>下一班</b><br>12:15 → 12:37。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">12:35</span><span class="tl-icon">🏛️</span><span class="tl-title">平等院</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>宇治站步行約 10 分（摘要）。庭園 8:45～17:30（17:15 止），庭園＋博物館 ¥700；鳳凰堂內部另 ¥300、9:30～16:10。<a href="https://www.byodoin.or.jp/guide/" target="_blank" rel="noopener">官網</a></p></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=平等院+宇治" target="_blank" rel="noopener">📍 平等院</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">16:00</span><span class="tl-icon">🚆</span><span class="tl-title">JR 奈良線｜宇治 16:22 → 黃檗 16:25</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>16:00 離開平等院，步行約 11 分回 JR 宇治站，搭往京都方向 1 站，¥150。</li><li>黃檗站步行約 5 分到萬福寺。</li></ol></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body"><b>下一班</b><br>16:40 → 16:43。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">17:00</span><span class="tl-icon">🏮</span><span class="tl-title">萬福寺｜夜間特別拜觀</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>2/12～14，17:00～21:00，大人 ¥1,000。<a href="https://www.obakusan.or.jp/information/3080" target="_blank" rel="noopener">官網</a></p></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>19:20 前後離開</b><br>回神戶要搭 19:34 的車。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=萬福寺+宇治" target="_blank" rel="noopener">📍 萬福寺</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">19:34</span><span class="tl-icon">🚆</span><span class="tl-title">JR｜黃檗 19:34 → 京都 20:14 → 三宮 21:07</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>黃檗 19:34 → 京都 19:53（¥240），領寄放的行李。</li><li>京都 20:14 新快速 → 三宮 21:07（¥1,110）。</li></ol></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body"><b>錯過時</b><br>黃檗下一班 19:45 → 20:03；京都下一班 20:29 → 21:22。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">21:15</span><span class="tl-icon">🏨</span><span class="tl-title">入住｜神戶住宿（未訂）</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>2/12～2/14 連住三晚。住宿還沒訂，暫以三宮站起算。</p></div>
+            <div class="tl-tips"><div class="tip book"><span class="tip-ico">📌</span><span class="tip-body"><b>待訂</b><br>公演連兩天、又碰上南京町春節祭，建議早訂可免費取消的房。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=三ノ宮駅" target="_blank" rel="noopener">📍 三宮（住宿未定）</a></div>
+        </div>
+        <div class="day-maps"><h4>📍 今日相關地圖</h4><div class="map-list"><a class="map-chip map-chip-primary" href="../map/index.html?day=4">🗺️ 在地圖上看這天</a></div></div>
+      </div>
+    </section>
+
+    <section class="day-section" id="day-5" data-date="2027-02-13">
+      <div class="container">
+        <div class="day-header"><div class="day-badge"><span class="day-num">5</span><span class="day-label">DAY</span></div><div class="day-info"><h2>Day 5｜2月13日（六）</h2><p class="date-str">ATEEZ 公演日：舊居留地、南京町、神戶港</p></div></div>
+        <div class="kind-legend"><span><b style="color:var(--primary)">▌</b>主行程＝已訂或非去不可</span><span><b style="color:var(--on-surface-muted)">┆</b>交通＝移動，不算在行程裡</span><span><b style="color:var(--secondary)">┊</b>彈性＝可左右滑動換方案</span></div>
+        <div class="timeline">
+          <div class="timeline-item is-flex"><div class="tl-header"><span class="tl-time">11:00</span><span class="tl-icon">💿</span><span class="tl-title">HMV 三宮 OPA</span><span class="tl-kind flex">彈性</span><span class="tl-plan" aria-hidden="true">A</span></div>
+            <div class="plans" data-plans><div class="plans-nav"><span class="plans-hint">方案</span><button type="button" class="plan-arrow" data-dir="-1" aria-label="上一個方案">‹</button><div class="plan-dots"><button type="button" class="plan-dot active" data-i="0" aria-label="方案 A">A</button><button type="button" class="plan-dot" data-i="1" aria-label="方案 B">B</button></div><button type="button" class="plan-arrow" data-dir="1" aria-label="下一個方案">›</button></div><div class="plans-viewport"><div class="plans-track">
+              <div class="plan is-active" data-i="0" data-icon="💿" role="tabpanel" aria-label="方案 A"><span class="plan-title" hidden>HMV 三宮 OPA</span><div class="plan-head"><span class="plan-tag">A</span>K-pop 專輯與周邊</div><div class="plan-body"><p>三宮 OPA きれい館 4F，11:00～21:00（摘要）。2027/2 的期間限定販售未查到。<a href="https://www.opa-club.com/sannomiya1/shop/639" target="_blank" rel="noopener">來源</a></p></div></div>
+              <div class="plan" data-i="1" data-icon="🛍️" role="tabpanel" aria-label="方案 B"><span class="plan-title" hidden>eKorea Town 三宮店</span><div class="plan-head"><span class="plan-tag">B</span>韓國周邊店</div><div class="plan-body"><p>中央區三宮町 3-9-7，11:00～19:00（2023/8 文章，是否仍營業未查到）。<a href="https://news.yahoo.co.jp/expert/articles/82ace40d9e7aca8f852bb94c0fe2de96f281f075" target="_blank" rel="noopener">來源</a></p><div class="plan-ref"><div class="pr-name">eKorea Town 三宮店</div><div class="pr-links"><a class="pr-map" href="https://maps.google.com/maps?q=神戸市中央区三宮町3-9-7" target="_blank" rel="noopener">在 Google Maps 開啟</a></div></div></div></div>
+            </div></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=三宮オーパ+神戸" target="_blank" rel="noopener">📍 HMV 三宮</a></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">11:40</span><span class="tl-icon">🏛️</span><span class="tl-title">舊居留地散步</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>從三宮往南步行的洋風街區，免費。<a href="https://www.feel-kobe.jp/column/kobe-retro/" target="_blank" rel="noopener">來源</a></p></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=旧居留地・大丸前駅" target="_blank" rel="noopener">📍 舊居留地</a></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">12:15</span><span class="tl-icon">🏮</span><span class="tl-title">南京町春節祭</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>舊居留地步行約 4 分。春節祭 2/11～14，免費逛。<a href="https://www.nankinmachi.or.jp/news/detail/171" target="_blank" rel="noopener">官網</a></p></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>2027 年節目與時間尚未公布</b><br>週六加祭典，研判人很多。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=南京町+神戸" target="_blank" rel="noopener">📍 南京町</a></div>
+          <div class="timeline-item is-flex"><div class="tl-header"><span class="tl-time">14:00</span><span class="tl-icon">🌊</span><span class="tl-title">美利堅公園與韓式拍貼亭</span><span class="tl-kind flex">彈性</span><span class="tl-plan" aria-hidden="true">A</span></div>
+            <div class="plans" data-plans><div class="plans-nav"><span class="plans-hint">方案</span><button type="button" class="plan-arrow" data-dir="-1" aria-label="上一個方案">‹</button><div class="plan-dots"><button type="button" class="plan-dot active" data-i="0" aria-label="方案 A">A</button><button type="button" class="plan-dot" data-i="1" aria-label="方案 B">B</button></div><button type="button" class="plan-arrow" data-dir="1" aria-label="下一個方案">›</button></div><div class="plans-viewport"><div class="plans-track">
+              <div class="plan is-active" data-i="0" data-icon="🌊" role="tabpanel" aria-label="方案 A"><span class="plan-title" hidden>美利堅公園與韓式拍貼亭</span><div class="plan-head"><span class="plan-tag">A</span>南京町步行約 12 分</div><div class="plan-body"><p>BE KOBE 地標；旁邊波止場町的 Photomatic 24 小時，1 次 ¥900、只收非現金。<a href="https://kobebrighten.com/ja/news/photomatic-kobe-hatobacho-open-2026/" target="_blank" rel="noopener">來源</a></p></div></div>
+              <div class="plan" data-i="1" data-icon="🗼" role="tabpanel" aria-label="方案 B"><span class="plan-title" hidden>神戶港塔</span><div class="plan-head"><span class="plan-tag">B</span>室內看港景</div><div class="plan-body"><p>南京町步行約 14 分，到會場約 24 分。展望＋屋頂 ¥1,200、僅展望 ¥1,000，需指定日時票。<a href="https://www.kobe-port-tower.com/" target="_blank" rel="noopener">官網</a></p><div class="plan-ref"><div class="pr-name">神戸ポートタワー</div><div class="pr-links"><a class="pr-map" href="https://maps.google.com/maps?q=神戸ポートタワー" target="_blank" rel="noopener">在 Google Maps 開啟</a></div></div></div></div>
+            </div></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=メリケンパーク+神戸" target="_blank" rel="noopener">📍 美利堅公園</a></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">15:40</span><span class="tl-icon">🎤</span><span class="tl-title">ATEEZ 公演｜GLION ARENA KOBE</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>2027 ATEEZ WORLD TOUR [ZERO TO ALL]。<b>開場 16:30、開演 17:30</b>。美利堅公園步行約 23 分，15:15 出發。<a href="https://ateez-official.jp/contents/1123026" target="_blank" rel="noopener">官網</a></p></div>
+            <div class="tl-tips"><div class="tip book"><span class="tip-ico">📌</span><span class="tip-body"><b>帶護照原本；要註冊 ticket board</b><br>只有當選的申請人與同行者本人能入場，FC 會員資格當天要有效。</span></div><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body">開場、開演時間可能變更。物販資訊還沒公布，要排隊買的話把前面行程提早。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=GLION+ARENA+KOBE" target="_blank" rel="noopener">📍 GLION ARENA</a></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">21:00</span><span class="tl-icon">🏨</span><span class="tl-title">回神戶住宿</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>散場時間為估算。會場步行約 24 分回三宮。</p></div><div class="tl-tips"><div class="tip book"><span class="tip-ico">📌</span><span class="tip-body"><b>滑雪直行巴士今天 23:59 截止預約</b><br>最好白天前就訂好。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=三ノ宮駅" target="_blank" rel="noopener">📍 三宮（住宿未定）</a></div>
+        </div>
+        <div class="day-maps"><h4>📍 今日相關地圖</h4><div class="map-list"><a class="map-chip map-chip-primary" href="../map/index.html?day=5">🗺️ 在地圖上看這天</a></div></div>
+      </div>
+    </section>
+
+    <section class="day-section" id="day-6" data-date="2027-02-14">
+      <div class="container">
+        <div class="day-header"><div class="day-badge"><span class="day-num">6</span><span class="day-label">DAY</span></div><div class="day-info"><h2>Day 6｜2月14日（日）</h2><p class="date-str">六甲山滑雪場</p></div></div>
+        <div class="kind-legend"><span><b style="color:var(--primary)">▌</b>主行程＝已訂或非去不可</span><span><b style="color:var(--on-surface-muted)">┆</b>交通＝移動，不算在行程裡</span><span><b style="color:var(--secondary)">┊</b>彈性＝可左右滑動換方案</span></div>
+        <div class="timeline">
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">07:22</span><span class="tl-icon">🚆</span><span class="tl-title">阪急神戶線｜神戶三宮 07:22 → 六甲 07:28</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>阪急神戶三宮站搭往大阪梅田方向到六甲，約 6 分，¥200。</li><li>到阪急六甲的直行巴士乘車處。</li></ol></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body"><b>下一班</b><br>07:32 → 07:38 當備援；07:42 → 07:49 只剩 6 分，很趕（站到巴士乘車處的位置與步行時間未查到）。</span></div></div></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">07:55</span><span class="tl-icon">🚌</span><span class="tl-title">直行巴士｜阪急六甲 07:55 → 雪場 08:30</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li><b>一定要搭</b>這班。往返車資含入園券 ¥4,900，完全預約制、不賣單程。<a href="https://www.rokkosan.com/ski/pickup/2568/" target="_blank" rel="noopener">官網</a></li></ol></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>2/13 23:59 前預約</b><br>乘車前一天為止取消收 40%。<b>別錯過這班</b>：下一班阪急六甲 09:45 發、10:20 才到，扣掉入園、租借、更衣，單板 10:30 的課基本趕不上，雙板也很難在 10:30 前完成報到（遲到要聯絡雪場）。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">08:30</span><span class="tl-icon">🏂</span><span class="tl-title">六甲山滑雪場｜第一次滑雪（要上課）</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>雙板或單板待定。</p><ul><li>雙板一般班 11:00～16:00（中午休 1 小時）¥5,600，含上課中纜車</li><li>單板一日班 10:30～15:00 ¥9,200，纜車另計（假日一日券 ¥3,300）</li><li>租借雪衣＋雪具：雙板 ¥5,000、單板 ¥6,000；手套 ¥500；保證金 ¥1,000</li></ul><p><a href="https://www.rokkosan.com/ski/fee/" target="_blank" rel="noopener">料金</a>・<a href="https://www.rokkosan.com/ski/school/ski_school/" target="_blank" rel="noopener">雙板課</a>・<a href="https://www.rokkosan.com/ski/school/snowboard_school/" target="_blank" rel="noopener">單板課</a></p></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>自備帽子和雪鏡</b><br>必戴、不出租。租借品不能預約、數量有限。</span></div><div class="tip book"><span class="tip-ico">📌</span><span class="tip-body">課程使用日 30 天前（約 1/15）起可網路預約；2/14 是否開課看學校行事曆。雙板課最少 2 人，開課 3 天前（2/11）16:00 未滿即取消；2/13 16:00 起取消要收費。10:30 前完成課程報到，官網建議開課前 1 小時到。</span></div><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body">2/11～14 雪場有粉物祭。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=六甲山スノーパーク" target="_blank" rel="noopener">📍 六甲山滑雪場</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">17:15</span><span class="tl-icon">🚌</span><span class="tl-title">直行巴士｜雪場 17:15 → 阪急六甲 17:55</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>回程第 2 便（第 1 便 15:30 發）。</li></ol></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>這是末班直行巴士</b><br>錯過要改搭山上巴士、纜車、市巴士，班次未查到。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">17:55</span><span class="tl-icon">🚉</span><span class="tl-title">阪急六甲站</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>下直行巴士，轉阪急回三宮。</p></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=阪急六甲駅" target="_blank" rel="noopener">📍 阪急六甲</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">18:09</span><span class="tl-icon">🚆</span><span class="tl-title">阪急神戶線｜六甲 18:09 → 神戶三宮 18:15</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>¥200；下一班 18:19。</li></ol></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">18:20</span><span class="tl-icon">🏨</span><span class="tl-title">回神戶住宿</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>住宿未定，暫以三宮站標示。</p></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=三ノ宮駅" target="_blank" rel="noopener">📍 三宮（住宿未定）</a></div>
+        </div>
+        <div class="day-maps"><h4>📍 今日相關地圖</h4><div class="map-list"><a class="map-chip map-chip-primary" href="../map/index.html?day=6">🗺️ 在地圖上看這天</a></div></div>
+      </div>
+    </section>
+
+    <section class="day-section" id="day-7" data-date="2027-02-15">
+      <div class="container">
+        <div class="day-header"><div class="day-badge"><span class="day-num">7</span><span class="day-label">DAY</span></div><div class="day-info"><h2>Day 7｜2月15日（一）</h2><p class="date-str">北野異人館 → 神戶機場</p></div></div>
+        <div class="kind-legend"><span><b style="color:var(--primary)">▌</b>主行程＝已訂或非去不可</span><span><b style="color:var(--on-surface-muted)">┆</b>交通＝移動，不算在行程裡</span><span><b style="color:var(--secondary)">┊</b>彈性＝可左右滑動換方案</span></div>
+        <div class="timeline">
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">08:35</span><span class="tl-icon">🚶</span><span class="tl-title">步行｜三宮 → 北野異人館</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>退房，行李寄在住宿。</li><li>三宮站步行約 15 分到風見雞之館（上坡）。</li></ol></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">09:00</span><span class="tl-icon">🐓</span><span class="tl-title">北野異人館｜風見雞之館</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>9:00～17:00（16:45 止），每月第 3 週二休。風見雞 ¥500，和萌黃之館 2 館券 ¥800。<a href="https://kobe-kazamidori.com/guide/" target="_blank" rel="noopener">官網</a></p></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body">週一神戶多數美術館、博物館休館，這天不排。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=風見鶏の館" target="_blank" rel="noopener">📍 風見雞之館</a></div>
+          <div class="timeline-item is-flex"><div class="tl-header"><span class="tl-time">11:00</span><span class="tl-icon">🚶</span><span class="tl-title">北野散步・萊茵之館</span><span class="tl-kind flex">彈性</span><span class="tl-plan" aria-hidden="true">A</span></div>
+            <div class="plans" data-plans><div class="plans-nav"><span class="plans-hint">方案</span><button type="button" class="plan-arrow" data-dir="-1" aria-label="上一個方案">‹</button><div class="plan-dots"><button type="button" class="plan-dot active" data-i="0" aria-label="方案 A">A</button><button type="button" class="plan-dot" data-i="1" aria-label="方案 B">B</button></div><button type="button" class="plan-arrow" data-dir="1" aria-label="下一個方案">›</button></div><div class="plans-viewport"><div class="plans-track">
+              <div class="plan is-active" data-i="0" data-icon="🚶" role="tabpanel" aria-label="方案 A"><span class="plan-title" hidden>北野散步・萊茵之館</span><div class="plan-head"><span class="plan-tag">A</span>不用跑遠</div><div class="plan-body"><p>萊茵之館免費。下午回三宮逛街。<a href="https://kobe-kazamidori.com/rhine/guide/" target="_blank" rel="noopener">官網</a></p></div></div>
+              <div class="plan" data-i="1" data-icon="💦" role="tabpanel" aria-label="方案 B"><span class="plan-title" hidden>布引瀑布</span><div class="plan-head"><span class="plan-tag">B</span>山路階梯，體力好再去</div><div class="plan-body"><p>新神戶站往北，雌瀧步行約 5 分、雄瀧約 15～20 分；免費。<a href="https://www.feel-kobe.jp/facilities/0000000093/" target="_blank" rel="noopener">來源</a></p><p>從風見雞之館往東走到新神戶站一帶（步行時間未查）。</p><div class="plan-ref"><div class="pr-name">布引の滝</div><div class="pr-links"><a class="pr-map" href="https://maps.google.com/maps?q=布引の滝+神戸" target="_blank" rel="noopener">在 Google Maps 開啟</a></div></div></div></div>
+            </div></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=ラインの館+神戸" target="_blank" rel="noopener">📍 萊茵之館</a></div>
+          <div class="timeline-item is-move transport"><div class="tl-header"><span class="tl-time">15:35</span><span class="tl-icon">🚈</span><span class="tl-title">Port Liner｜三宮 15:35 → 神戶機場 16:00</span><span class="tl-kind move">交通</span></div>
+            <div class="tl-detail"><p>導遊型交通指引：</p><ol><li>15:20 前回住宿領行李。</li><li>三宮搭往神戶機場方向，¥340。</li><li>長榮是國際線，研判在第 2 航廈（第 1 航廈步行約 5 分），以機票為準。</li></ol></div>
+            <div class="tl-tips"><div class="tip info"><span class="tip-ico">💡</span><span class="tip-body"><b>下一班</b><br>15:40 → 16:05。</span></div></div></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">16:00</span><span class="tl-icon">🧳</span><span class="tl-title">神戶機場報到</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>起飛前約 3 小時到（估算）。</p></div>
+            <div class="tl-tips"><div class="tip warn"><span class="tip-ico">⚠️</span><span class="tip-body"><b>報到開始與截止時間未查到</b><br>出發前向長榮確認。</span></div></div>
+            <a class="map-link" href="https://maps.google.com/maps?q=神戸空港" target="_blank" rel="noopener">📍 神戶機場</a></div>
+          <div class="timeline-item is-main"><div class="tl-header"><span class="tl-time">19:00</span><span class="tl-icon">🛫</span><span class="tl-title">回程 BR175｜神戶 19:00 → 桃園 21:15</span><span class="tl-kind main">主行程</span></div>
+            <div class="tl-detail"><p>當地時間，飛行 3 小時 15 分。</p></div></div>
+        </div>
+        <div class="day-maps"><h4>📍 今日相關地圖</h4><div class="map-list"><a class="map-chip map-chip-primary" href="../map/index.html?day=7">🗺️ 在地圖上看這天</a></div></div>
       </div>
     </section>
 
@@ -93,7 +297,7 @@
   <!-- ====== FOOTER ====== -->
   <footer class="site-footer">
     <div class="container">
-      <p>關西之旅｜〔M/D - M/D〕</p>
+      <p>關西之旅｜2/9 - 2/15</p>
       <p><a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a></p>
     </div>
   </footer>

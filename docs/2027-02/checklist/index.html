@@ -160,16 +160,32 @@ window.CHECKLIST = [
     items: [
       {
         id: 'flight',
-        t: '航班：〔航空公司 班號〕',
+        t: '航班：長榮 BR148／BR175',
         tag: 'info',
-        d: '〔查證後填〕'
+        d: '去程 2/9 高雄 15:25 → 關西 19:15；回程 2/15 神戶 19:00 → 桃園 21:15。'
       },
       {
-        id: 'hotel1',
-        t: '住宿①：〔名稱〕（〔日期〕）',
-        tag: 'info',
-        d: '〔查證後填〕'
+        id: 'ticket',
+        t: 'ATEEZ 2/13 公演門票 2 張（已抽中）：確認繳款完成',
+        tag: 'when',
+        d: '繳款期限 <b>2026/12/1（二）23:59 日本時間</b>（台灣 22:59）。入場帶護照原本，FC 會員資格公演當天要有效，同行者收票要註冊 ticket board。<a href=\'https://ateez-official.jp/contents/1123026\'>官方公告</a>'
       }
+    ]
+  },
+  {
+    id: 'todo',
+    title: '📝 要先訂、要先查的',
+    items: [
+      { id: 'osaka', t: '訂大阪住宿 2/9、2/10', tag: 'must', d: '' },
+      { id: 'ogoto', t: '訂おごと溫泉 2/11，並聯絡接駁車', tag: 'must', d: '' },
+      { id: 'kobe', t: '訂神戶住宿 2/12～2/14（3 晚）', tag: 'must', d: '同行者日期未定時，選可免費取消的房。' },
+      { id: 'esim-kyoto', t: '查京都站行李寄放處', tag: 'rec', d: '2/12 要寄一整天，晚上約 19:55 領。' },
+      { id: 'lesson', t: '1 月中：決定雙板或單板、訂滑雪課', tag: 'when', d: '使用日 30 天前（約 1/15）起可網路預約。<a href=\'https://www.rokkosan.com/ski/school/\'>學校頁</a>' },
+      { id: 'gear', t: '準備滑雪帽子與雪鏡', tag: 'need', d: '雪場必戴、不出租。' },
+      { id: 'bus', t: '2/13 23:59 前預約滑雪直行巴士', tag: 'when', d: '<a href=\'https://www.rokkosan.com/ski/pickup/2568/\'>官網</a>' },
+      { id: 'koshin', t: '1 月：確認 2/10 初庚申日期', tag: 'rec', d: '日期是用干支推算的。' },
+      { id: 'idol', t: '1 月：查 ATEEZ 物販、快閃店、應援咖啡廳公告', tag: 'rec', d: '' },
+      { id: 'br175', t: '向長榮確認神戶機場航廈與報到截止時間', tag: 'rec', d: '' }
     ]
   },
   {

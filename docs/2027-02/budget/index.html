@@ -21,7 +21,7 @@
 <header class="site-header" data-hero>
   <div class="container">
     <h1>💴 預算追蹤</h1>
-    <p class="sub">〔YYYY 年 M 月 D 日～D 日〕｜〔N 天 N 夜〕｜每人</p>
+    <p class="sub">2027 年 2 月 9 日～15 日｜7 天 6 夜｜每人</p>
     <div class="toolbar">
       <a class="tb-link" href="../index.html">← 回首頁</a>
       <a class="tb-link" href="../final/index.html">📅 行程表</a>
@@ -72,7 +72,7 @@
 </main>
 
 <footer class="site-footer">
-  <p>〔YYYY 年 M 月 D 日～D 日〕｜每人｜門票金額待行程排定後查證</p>
+  <p>2027 年 2 月 9 日～15 日｜每人｜門票金額查證於 2026 年 11 月</p>
 </footer>
 
 <script src="../hero/hero.js"></script>
@@ -90,7 +90,14 @@ window.BUDGET = {
   /* 每天一筆；行程排定後，把主行程已查證的門票與車票（每人・當地貨幣）填進 fixed，例：
      { name: '〇〇 入場', amount: 500 }。彈性方案不算 */
   days: [
-    { n: 1, date: '〔M/D（○）〕', title: '〔這天的主題〕', fixed: [] },
+    /* 主行程已查證的門票與車票合計 ¥29,000／人；滑雪課程與租借待板型決定後再加 */
+    { n: 1, date: '2/9（二）', title: '抵達大阪', fixed: [] },
+    { n: 2, date: '2/10（三）', title: '天王寺・大阪城', fixed: [ { name: '大阪城天守閣', amount: 1200 }, { name: '大阪城燈飾秀', amount: 2000 } ] },
+    { n: 3, date: '2/11（四）', title: '長濱・おごと溫泉', fixed: [ { name: '長濱盆梅展', amount: 1000 } ] },
+    { n: 4, date: '2/12（五）', title: '京都・宇治 → 神戶', fixed: [ { name: '東寺 五重塔特別公開', amount: 1200 }, { name: '平等院 庭園＋博物館', amount: 700 }, { name: '萬福寺 夜間拜觀', amount: 1000 } ] },
+    { n: 5, date: '2/13（六）', title: 'ATEEZ 公演', fixed: [ { name: 'ATEEZ 公演門票（系統手續費另計）', amount: 16500 } ] },
+    { n: 6, date: '2/14（日）', title: '六甲山滑雪場', fixed: [ { name: '直行巴士往返＋入園', amount: 4900 } ] },
+    { n: 7, date: '2/15（一）', title: '北野異人館 → 回程', fixed: [ { name: '風見雞之館', amount: 500 } ] },
   ],
 };
 </script>

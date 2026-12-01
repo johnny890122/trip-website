@@ -1,10 +1,60 @@
 {
   "_說明": [
     "這趟的移動路線定義，由 scripts/build-routes.js --trip <id> 轉成 docs/<id>/map/routes.json；完整說明見 scripts/build-routes.js 檔頭。",
-    "每一天是一串「區段」：from／to 是行程表卡片的時間（有 map-link 的卡片），當天從住宿出發是 \"start\"；行程表有地點以後，每一天、每一段都要定義。",
-    "legs 的寫法：步行 { \"mode\": \"walk\" }；鐵路 { \"mode\": \"rail\", \"relation\": <OSM route relation id>, \"board\": \"上車站\", \"alight\": \"下車站\", \"label\": \"顯示名稱\" }（站名照 OSM）；地鐵 \"mode\": \"subway\"、公車 \"mode\": \"bus\" 同樣寫法；OSM 沒有 relation 的 { \"mode\": \"car\", \"label\": \"…\" }（car 會從目前位置直接開到這一段的終點，所以**放在 legs 最後**；後面還有搭車的話，拆成兩段）；只有一條 way 的用 \"way\": <id> 取代 relation；relation 缺站時加 \"stations\": { \"站名\": [緯度, 經度] }。",
-    "例：{ \"from\": \"09:00\", \"to\": \"09:50\", \"legs\": [ { \"mode\": \"rail\", \"relation\": 1972960, \"board\": \"池袋\", \"alight\": \"新宿\", \"label\": \"山手線\" } ] }；彈性方案走法不同時加 \"cases\": [ { \"from\": [\"B\"], \"to\": [\"A\"], \"legs\": [...] } ]；分頭行動同一時間兩條線時加 \"who\": \"family\"／\"solo\"。",
-    "直通運轉（例：都営新宿線 → 京王新線 直通到笹塚）：OSM 的 relation 各自只到自己的終點站，所以寫成**接續的兩段**（都営新宿線 岩本町 → 新線新宿、京王線 新線新宿 → 笹塚），卡片照樣寫一班直通；站不在 relation 裡時 rebuild 會報「沒有這一站」。"
+    "區段的 from／to 是行程表裡「有 map-link 的卡片」時間；當天從住宿出發是 \"start\"。住宿還沒訂：大阪以南海難波、神戶以三宮站代替。"
   ],
-  "days": {}
+  "days": {
+    "1": [
+      { "from": "19:15", "to": "21:30", "legs": [ { "mode": "rail", "relation": 18668905, "board": "関西空港", "alight": "なんば", "label": "南海空港急行" } ] }
+    ],
+    "2": [
+      { "from": "start", "to": "11:00", "legs": [ { "mode": "subway", "relation": 2411153, "board": "なんば", "alight": "天王寺", "label": "御堂筋線" } ],
+        "cases": [ { "to": ["B"], "legs": [ { "mode": "subway", "relation": 444891, "board": "なんば", "alight": "鶴橋", "label": "千日前線" } ] } ] },
+      { "from": "11:00", "to": "13:45", "legs": [ { "mode": "walk" } ],
+        "cases": [ { "from": ["B"], "legs": [ { "mode": "rail", "relation": 10073682, "board": "桃谷", "alight": "天王寺", "label": "JR 大阪環状線" } ] } ] },
+      { "from": "13:45", "to": "15:15", "legs": [ { "mode": "rail", "relation": 10073683, "board": "天王寺", "alight": "大阪城公園", "label": "JR 大阪環状線" } ] },
+      { "from": "15:15", "to": "17:45", "legs": [ { "mode": "walk" } ] },
+      { "from": "17:45", "to": "19:30", "legs": [
+        { "mode": "subway", "relation": 444907, "board": "谷町四丁目", "alight": "谷町九丁目", "label": "谷町線" },
+        { "mode": "subway", "relation": 8028803, "board": "谷町九丁目", "alight": "なんば", "label": "千日前線" } ] }
+    ],
+    "3": [
+      { "from": "start", "to": "11:20", "legs": [
+        { "mode": "subway", "relation": 444899, "board": "なんば", "alight": "西梅田", "label": "四つ橋線" },
+        { "mode": "rail", "relation": 11830285, "board": "大阪", "alight": "京都", "label": "JR 東海道本線" },
+        { "mode": "rail", "relation": 11789435, "board": "京都", "alight": "長浜", "label": "JR 琵琶湖線" } ] },
+      { "from": "11:20", "to": "12:30", "legs": [ { "mode": "walk" } ] },
+      { "from": "12:30", "to": "16:15", "legs": [
+        { "mode": "rail", "relation": 11789435, "board": "長浜", "alight": "山科", "label": "JR 琵琶湖線" },
+        { "mode": "rail", "relation": 11809992, "board": "山科", "alight": "おごと温泉", "label": "JR 湖西線" } ] }
+    ],
+    "4": [
+      { "from": "start", "to": "10:15", "legs": [ { "mode": "rail", "relation": 11809993, "board": "おごと温泉", "alight": "京都", "label": "JR 湖西線" } ] },
+      { "from": "10:15", "to": "12:35", "legs": [ { "mode": "rail", "relation": 1952693, "board": "京都", "alight": "宇治", "label": "JR 奈良線" } ] },
+      { "from": "12:35", "to": "17:00", "legs": [ { "mode": "rail", "relation": 11492910, "board": "宇治", "alight": "黄檗", "label": "JR 奈良線" } ] },
+      { "from": "17:00", "to": "21:15", "legs": [
+        { "mode": "rail", "relation": 11492910, "board": "黄檗", "alight": "京都", "label": "JR 奈良線" },
+        { "mode": "rail", "relation": 19148301, "board": "京都", "alight": "三ノ宮", "label": "JR 新快速" } ] }
+    ],
+    "5": [
+      { "from": "start", "to": "11:00", "legs": [ { "mode": "walk" } ] },
+      { "from": "11:00", "to": "11:40", "legs": [ { "mode": "walk" } ] },
+      { "from": "11:40", "to": "12:15", "legs": [ { "mode": "walk" } ] },
+      { "from": "12:15", "to": "14:00", "legs": [ { "mode": "walk" } ] },
+      { "from": "14:00", "to": "15:40", "legs": [ { "mode": "walk" } ] },
+      { "from": "15:40", "to": "21:00", "legs": [ { "mode": "walk" } ] }
+    ],
+    "6": [
+      { "from": "start", "to": "08:30", "legs": [
+        { "mode": "rail", "relation": 11966498, "board": "神戸三宮", "alight": "六甲", "label": "阪急神戸線" },
+        { "mode": "car", "label": "直行巴士" } ] },
+      { "from": "08:30", "to": "17:55", "legs": [ { "mode": "car", "label": "直行巴士" } ] },
+      { "from": "17:55", "to": "18:20", "legs": [ { "mode": "rail", "relation": 11966252, "board": "六甲", "alight": "神戸三宮", "label": "阪急神戸線" } ] }
+    ],
+    "7": [
+      { "from": "start", "to": "09:00", "legs": [ { "mode": "walk" } ] },
+      { "from": "09:00", "to": "11:00", "legs": [ { "mode": "walk" } ] },
+      { "from": "11:00", "to": "16:00", "legs": [ { "mode": "subway", "relation": 6031863, "board": "三宮", "alight": "神戸空港", "label": "ポートライナー" } ] }
+    ]
+  }
 }

@@ -6,7 +6,12 @@
     "country：Nominatim 只在這個國家查（ISO 代碼，jp、cn…）；沒寫就是 jp。jp 以外不做日文漢字的查詢變體。"
   ],
   "country": "jp",
-  "fixed": {},
+  "fixed": {
+    "南海なんば駅": { "lat": 34.6636, "lon": 135.5019, "osm": "Nominatim なんばパークス／難波駅附近（概略）", "geocodedQuery": "なんばパークス", "note": "住宿未定的代用點，座標是南海難波站概略位置" },
+    "三宮オーパ 神戸": { "lat": 34.691575, "lon": 135.193658, "osm": "Nominatim「OPA 三宮」（三宮センター街）", "geocodedQuery": "OPA 三宮", "note": "HMV 所在館別出發前核對" }
+  },
   "override": {},
-  "plans": {}
+  "plans": {
+    "神戸市中央区三宮町3-9-7": { "lat": 34.691575, "lon": 135.193658, "src": "借用三宮センター街座標（店家座標未查到）" }
+  }
 }
