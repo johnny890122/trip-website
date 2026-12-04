@@ -244,7 +244,7 @@ def main():
             continue
         rows = [r for r in data["series"].get(skey, []) if r[0] != t]   # 同一天重跑就覆蓋
         hist = [r[1] for r in rows]
-        data["series"][skey] = rows + [[t, price, flights]]
+        data["series"][skey] = sorted(rows + [[t, price, flights]])   # 依查詢日排序
         z, n = zscore(hist, price), threshold(cfg, d, len(hist))
         cand = {"route": f"{'/'.join(cfg['origin'])}⇄{d['name']}（{d['code']}）", "holiday": h["name"],
                 "dep": dep.isoformat(), "ret": ret.isoformat(), "price": price, "flights": flights,

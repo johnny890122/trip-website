@@ -25,6 +25,7 @@ jobs:
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
+      TZ: Asia/Taipei   # 查詢日用台北日期；runner 預設 UTC 會記成前一天
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
