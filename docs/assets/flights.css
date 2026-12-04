@@ -1,0 +1,74 @@
+/* 機票追蹤儀表板（docs/flights/）：沿用 home.css 的色票與版頭 */
+:root {
+  --cheap: #257de0;      /* 發散色：便宜（藍） */
+  --pricey: #ec4647;     /* 發散色：貴（紅） */
+  --neutral: #efefef;    /* 中點：灰 */
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --cheap: #338ced; --pricey: #eb6263; --neutral: #383838; }
+}
+:root[data-theme="dark"] { --cheap: #338ced; --pricey: #eb6263; --neutral: #383838; }
+
+.flights main { max-width: 1000px; }
+.flights section { margin-bottom: 32px; }
+.flights h2 { font-size: 1.1rem; margin-bottom: 8px; }
+.flights .back { margin-bottom: 16px; font-size: 0.9rem; }
+.flights a { color: var(--secondary); }
+.note { font-size: 0.84rem; color: var(--muted); margin-bottom: 10px; }
+
+/* 色階（同一組級距也用在圖例） */
+.b-c2  { background: color-mix(in oklab, var(--cheap) 50%, var(--surface)); }
+.b-c1  { background: color-mix(in oklab, var(--cheap) 22%, var(--surface)); }
+.b-mid { background: var(--neutral); }
+.b-e1  { background: color-mix(in oklab, var(--pricey) 22%, var(--surface)); }
+.b-e2  { background: color-mix(in oklab, var(--pricey) 45%, var(--surface)); }
+.b-na  { background: var(--surface); outline: 1px dashed var(--border); outline-offset: -3px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; }
+.legend .sw { display: inline-block; width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 5px; }
+
+/* 低價清單 */
+.deals { list-style: none; display: grid; gap: 6px; }
+.deals button, .matrix button, .combos button {
+  font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: left;
+}
+.deals button {
+  width: 100%; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--cheap) 18%, var(--surface));
+}
+
+/* 矩陣：只有表格自己橫向捲動，頁面不捲 */
+.matrix-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.matrix { border-collapse: separate; border-spacing: 2px; font-size: 0.84rem; min-width: 100%; }
+.matrix th { font-weight: 600; padding: 6px 8px; text-align: left; white-space: nowrap; vertical-align: bottom; }
+.matrix th small, .matrix td small { display: block; font-size: 0.72rem; color: var(--muted); font-weight: 400; }
+.matrix tbody th { position: sticky; left: 0; background: var(--surface); }
+.matrix td { border-radius: 4px; padding: 0; text-align: center; }
+.matrix td.empty { color: var(--muted); }
+.matrix td button { width: 100%; min-width: 64px; min-height: 44px; padding: 4px 6px; text-align: center; font-variant-numeric: tabular-nums; }
+.matrix td button:focus-visible, .deals button:focus-visible { outline: 2px solid var(--primary); }
+
+/* 細節 */
+.combos { width: 100%; border-collapse: collapse; font-size: 0.84rem; margin-bottom: 14px; }
+.combos th, .combos td { padding: 6px 8px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.combos td { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.combos tr.is-sel { background: color-mix(in oklab, var(--secondary) 12%, transparent); }
+.combos button { color: var(--secondary); text-decoration: underline; }
+
+.chart-fig figcaption { font-size: 0.84rem; color: var(--muted); margin-bottom: 6px; }
+.chart-box { position: relative; }
+.chart { width: 100%; height: auto; display: block; overflow: visible; }
+.chart .grid { stroke: var(--border); stroke-width: 1; }
+.chart .axis, .chart .ref-label { fill: var(--muted); font-size: 11px; }
+.chart .line { fill: none; stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
+.chart .dot { fill: var(--text); stroke: var(--surface); stroke-width: 2; }
+.chart .ref-avg { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.chart .ref-thr { stroke: var(--cheap); stroke-width: 1.5; stroke-dasharray: 6 3; }
+.chart .cross { stroke: var(--muted); stroke-width: 1; }
+.chart .hover-dot { fill: var(--text); stroke: var(--surface); stroke-width: 2; }
+.chart .hit { fill: transparent; }
+.tip {
+  position: absolute; transform: translate(-50%, calc(-100% - 12px)); pointer-events: none;
+  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
+  border-radius: 8px; padding: 6px 10px; font-size: 0.78rem; white-space: nowrap;
+}

@@ -1,0 +1,32 @@
+{
+  "origin": ["TPE"],
+  "destinations": [
+    { "code": "TYO", "name": "東京", "airports": ["NRT", "HND"] },
+    { "code": "OSA", "name": "大阪", "airports": ["KIX"] },
+    { "code": "FUK", "name": "福岡", "airports": ["FUK"] },
+    { "code": "OKA", "name": "沖繩", "airports": ["OKA"] },
+    { "code": "CTS", "name": "札幌", "airports": ["CTS"] },
+    { "code": "NGO", "name": "名古屋", "airports": ["NGO"] },
+    { "code": "HKD", "name": "函館", "airports": ["HKD"] },
+    { "code": "KMQ", "name": "小松", "airports": ["KMQ"] },
+    { "code": "SDJ", "name": "仙台", "airports": ["SDJ"] },
+    { "code": "BKK", "name": "曼谷", "airports": ["BKK"] },
+    { "code": "SGN", "name": "胡志明市", "airports": ["SGN"] },
+    { "code": "HAN", "name": "河內", "airports": ["HAN"] },
+    { "code": "DAD", "name": "峴港", "airports": ["DAD"] },
+    { "code": "SIN", "name": "新加坡", "airports": ["SIN"] },
+    { "code": "KUL", "name": "吉隆坡", "airports": ["KUL"] },
+    { "code": "MNL", "name": "馬尼拉", "airports": ["MNL"] },
+    { "code": "CEB", "name": "宿霧", "airports": ["CEB"] },
+    { "code": "DPS", "name": "峇里島", "airports": ["DPS"] }
+  ],
+  "manual_holidays": [],
+  "min_holiday_days": 3,
+  "horizon_days": [14, 300],
+  "n": 1.5,
+  "n_young_extra": 0.5,
+  "min_samples": 8,
+  "mature_samples": 20,
+  "renotify_drop": 0.05,
+  "fail_ratio": 0.5
+}

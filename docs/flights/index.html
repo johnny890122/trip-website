@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>機票追蹤</title>
+<meta name="description" content="台灣連假直飛來回票價，和這趟自己的歷史價格比較">
+<meta name="theme-color" content="#B5451B">
+<link rel="stylesheet" href="../assets/home.css">
+<link rel="stylesheet" href="../assets/flights.css">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script src="../assets/offline.js" defer></script>
+<script src="../assets/flights.js" defer></script>
+</head>
+<body class="flights">
+
+<header>
+  <h1>✈️ 機票追蹤</h1>
+  <p id="meta">載入中…</p>
+</header>
+
+<main>
+  <p class="back"><a href="../index.html">← 旅行列表</a></p>
+
+  <section>
+    <h2>今天低於門檻</h2>
+    <div id="deals"></div>
+  </section>
+
+  <section>
+    <h2>假期 × 目的地</h2>
+    <p class="note">格內是 4 種日期組合中最便宜的直飛來回（1 成人經濟艙，<strong>不含托運</strong>）。顏色是和這組行程自己的歷史比：越藍越便宜、越紅越貴；「累積中」是樣本還不夠。點一格看價格走勢。</p>
+    <div class="legend" id="legend"></div>
+    <div class="matrix-wrap"><table class="matrix" id="matrix"></table></div>
+  </section>
+
+  <section id="detail" hidden></section>
+
+  <section>
+    <h2>抓取紀錄</h2>
+    <div id="runs"></div>
+  </section>
+</main>
+
+</body>
+</html>

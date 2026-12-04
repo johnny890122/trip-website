@@ -9,7 +9,7 @@
  * 改版時把 CACHE 的版本號 +1，舊快取會在 activate 時清掉。
  * hero 照片（約 11 MB）不預先快取，看過的才存。
  */
-const CACHE = 'site-v179';
+const CACHE = 'site-v180';
 
 const PRECACHE = [
   './',
@@ -34,6 +34,11 @@ const PRECACHE = [
   './assets/home.css',
   './assets/intro.css',
   './assets/intro.js',
+  // 機票追蹤（不是某一趟；data.json 由 scripts/flights/track.py 產生）
+  './flights/index.html',
+  './flights/data.json',
+  './assets/flights.css',
+  './assets/flights.js',
   // 每一趟：首頁、各頁、地圖資料、頁首照片清單（加一趟時照這一段複製一份）
   './2027-02/index.html',
   './2027-02/hero/hero.js',

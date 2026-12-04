@@ -23,6 +23,7 @@
 | `docs/index.html` | 旅行列表（GitHub Pages 根路徑） |
 | `docs/assets/`、`scripts/` | 共用的程式與樣式，不寫任何一趟的資料 |
 | `trips/_template/` | 新的一趟的範本（用 `/new-trip`） |
+| `scripts/flights/`、`docs/flights/` | 機票追蹤（不屬於某一趟）：`config.json` 設出發地、目的地、門檻；`track.py` 由 `.github/workflows/flights.yml` 每 2 天跑，寫 `docs/flights/data.json`（產生檔）、低價開 issue。測試 `python3 scripts/flights/test_track.py` |
 
 `<id>` 是出發的年月（`YYYY-MM`）。`docs/` 整個會部署出去：**不公開的東西不要放在 `docs/`**。
 改完頁面停下來時，Stop hook 會自動跑 `node scripts/rebuild.js --trip <id>`（重建地圖、新版介面、Service Worker 快取版本）；失敗會把錯誤丟回來要你修。
