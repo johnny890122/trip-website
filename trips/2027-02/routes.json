@@ -19,19 +19,35 @@
         { "mode": "subway", "relation": 8028803, "board": "谷町九丁目", "alight": "なんば", "label": "千日前線" } ] }
     ],
     "3": [
-      { "from": "start", "to": "11:20", "legs": [
+      { "from": "start", "to": "10:10", "legs": [
         { "mode": "subway", "relation": 444899, "board": "なんば", "alight": "西梅田", "label": "四つ橋線" },
-        { "mode": "rail", "relation": 11830285, "board": "大阪", "alight": "京都", "label": "JR 東海道本線" },
-        { "mode": "rail", "relation": 11789435, "board": "京都", "alight": "長浜", "label": "JR 琵琶湖線" } ] },
-      { "from": "11:20", "to": "12:30", "legs": [ { "mode": "walk" } ] },
-      { "from": "12:30", "to": "16:15", "legs": [
-        { "mode": "rail", "relation": 11789435, "board": "長浜", "alight": "山科", "label": "JR 琵琶湖線" },
+        { "mode": "rail", "relation": 11830285, "board": "大阪", "alight": "京都", "label": "JR 東海道本線（新快速）" },
+        { "mode": "rail", "relation": 11789435, "board": "京都", "alight": "彦根", "label": "JR 琵琶湖線（新快速）" } ] },
+      { "from": "10:10", "to": "11:25", "legs": [ { "mode": "walk" } ] },
+      { "from": "11:25", "to": "13:55", "legs": [
+        { "mode": "rail", "relation": 11789435, "board": "彦根", "alight": "近江八幡", "label": "JR 琵琶湖線" },
+        { "mode": "car", "label": "近江鉄道バス（OSM 沒有 route relation，改畫 OSRM 開車路徑）" } ] },
+      { "from": "13:55", "to": "15:20", "legs": [ { "mode": "walk" } ] },
+      { "from": "15:20", "to": "16:36", "legs": [ { "mode": "car", "label": "近江鉄道バス（OSM 沒有 route relation，改畫 OSRM 開車路徑）" } ] },
+      { "from": "16:36", "to": "17:31", "legs": [
+        { "mode": "rail", "relation": 11789435, "board": "近江八幡", "alight": "山科", "label": "JR 琵琶湖線（新快速）" },
         { "mode": "rail", "relation": 11809992, "board": "山科", "alight": "おごと温泉", "label": "JR 湖西線" } ] }
     ],
     "4": [
-      { "from": "start", "to": "10:15", "legs": [ { "mode": "rail", "relation": 11809993, "board": "おごと温泉", "alight": "京都", "label": "JR 湖西線" } ] },
-      { "from": "10:15", "to": "12:35", "legs": [ { "mode": "rail", "relation": 1952693, "board": "京都", "alight": "宇治", "label": "JR 奈良線" } ] },
-      { "from": "12:35", "to": "17:00", "legs": [ { "mode": "rail", "relation": 11492910, "board": "宇治", "alight": "黄檗", "label": "JR 奈良線" } ] },
+      { "from": "start", "to": "11:11", "legs": [
+        { "mode": "rail", "relation": 11809993, "board": "おごと温泉", "alight": "京都", "label": "JR 湖西線" },
+        { "mode": "rail", "relation": 1952693, "board": "京都", "alight": "東福寺", "label": "JR 奈良線" },
+        { "mode": "rail", "relation": 1921059, "board": "東福寺", "alight": "出町柳", "label": "京阪本線・鴨東線", "stations": { "出町柳": [35.03067, 135.77319] } },
+        { "mode": "rail", "relation": 11961440, "board": "出町柳", "alight": "宝ヶ池", "label": "叡山電鉄叡山本線", "stations": { "出町柳": [35.03067, 135.77319], "宝ヶ池": [35.05819, 135.79225] } },
+        { "mode": "rail", "relation": 11594591, "board": "宝ヶ池", "alight": "貴船口", "label": "叡山電鉄鞍馬線" },
+        { "mode": "car", "label": "京都バス33（OSM 沒有 route relation，改畫 OSRM 開車路徑）" } ] },
+      { "from": "11:11", "to": "12:36", "legs": [ { "mode": "car", "label": "京都バス33（OSM 沒有 route relation，改畫 OSRM 開車路徑）" } ] },
+      { "from": "12:36", "to": "13:53", "legs": [
+        { "mode": "rail", "relation": 11594591, "board": "貴船口", "alight": "宝ヶ池", "label": "叡山電鉄鞍馬線" },
+        { "mode": "rail", "relation": 11961440, "board": "宝ヶ池", "alight": "出町柳", "label": "叡山電鉄叡山本線", "stations": { "出町柳": [35.03067, 135.77319], "宝ヶ池": [35.05819, 135.79225] } },
+        { "mode": "rail", "relation": 1921059, "board": "出町柳", "alight": "中書島", "label": "京阪本線（特急）", "stations": { "出町柳": [35.03067, 135.77319], "中書島": [34.92665, 135.75970] } },
+        { "mode": "rail", "relation": 11102876, "board": "中書島", "alight": "宇治", "label": "京阪宇治線（京阪宇治）" } ] },
+      { "from": "13:53", "to": "17:00", "legs": [ { "mode": "rail", "relation": 11492910, "board": "宇治", "alight": "黄檗", "label": "JR 奈良線" } ] },
       { "from": "17:00", "to": "21:15", "legs": [
         { "mode": "rail", "relation": 11492910, "board": "黄檗", "alight": "京都", "label": "JR 奈良線" },
         { "mode": "rail", "relation": 19148301, "board": "京都", "alight": "三ノ宮", "label": "JR 新快速" } ] }

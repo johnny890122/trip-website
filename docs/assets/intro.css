@@ -44,6 +44,10 @@
 .in-tbl th { background: var(--surface-alt); color: var(--muted); font-weight: 600; }
 .in-tbl td:first-child { font-weight: 700; white-space: nowrap; }
 
+.in-ty { margin-left: auto; font-size: 0.7rem; color: var(--muted); white-space: nowrap; }
+[hidden] { display: none !important; }
+body[data-t] .in-aux { display: none; }
+
 /* 篩選：body 上的 data-f 決定顯示哪一種狀態（intro.js 切換，不存設定） */
 body[data-f="done"] [data-st]:not([data-st="done"]),
 body[data-f="visited"] [data-st]:not([data-st="visited"]),
