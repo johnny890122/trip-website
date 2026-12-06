@@ -228,15 +228,21 @@ def main():
 
     ok = failed = 0
     best = {}   # 航線＋假期 → z 最低的那組
-    for i, (d, h, dep, ret) in enumerate(jobs):
+    queue = list(jobs)   # 失敗的放回隊尾重試一次（Google 偶爾回空頁）
+    for i, (d, h, dep, ret) in enumerate(queue):
+        if i == len(jobs):
+            time.sleep(30)
         hkey = f"{d['code']}|{h['start']}"
         skey = f"{hkey}|{dep}_{ret}"
         try:
             price, flights = search(cfg["origin"], d["airports"], dep, ret)
             ok += 1
         except Exception as e:
-            failed += 1
-            print(f"失敗 {skey}：{e}", file=sys.stderr)
+            if i < len(jobs):
+                queue.append((d, h, dep, ret))
+            else:
+                failed += 1
+            print(f"失敗{'（稍後重試）' if i < len(jobs) else ''} {skey}：{e}", file=sys.stderr)
             continue
         finally:
             time.sleep(1)
